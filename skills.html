@@ -13,18 +13,20 @@
   <main>
     <h1><span data-i18n="Codex:Skill.title">Skills</span></h1>
     <p class="intro"><span data-i18n="Codex:Skill.desc">Active abilities that define your combat style. Upgrade them with morphs and evolutions.</span></p>
+    <p class="intro"><span data-i18n="Wiki:skills.progression.intro">Every skill evolves in a fixed order: you choose its targeting right when you buy it. As it levels up, you pick Evolution 1, then Evolution 2, then one effect evolution – after that, stat evolutions follow endlessly.</span></p>
     <div class="skill-block">
-      <h2><img class="icon-img icon-md" src="icons/skills/fungal-blast.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <span data-i18n="Skills:fungalBlast.title">Fungal Blaster</span> <span class="badge"><img class="icon-img icon-sm" src="icons/skills/target-nearest-enemy.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <span data-i18n="TargetingEvolutions:TargetNearestEnemy.title">Nearest</span></span></h2>
+      <h2><img class="icon-img icon-md" src="icons/skills/fungal-blast.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <span data-i18n="Skills:fungalBlast.title">Fungal Blaster</span></h2>
       <p><span data-i18n="Skills:fungalBlast.desc">Fires a spore projectile straight toward an enemy.</span></p>
-      <p>Price: 100 Mycelium</p>
-      <h3>Base Stats</h3>
+      <p><span data-i18n="Wiki:skills.price" data-i18n-args="[&quot;100&quot;]">Price: 100 Mycelium</span></p>
+      <h3><span data-i18n="Wiki:skills.baseStats">Base Stats</span></h3>
       <div class="table-wrap">
         <table class="data-table">
-          <thead><tr><th>Stat</th><th>Value</th></tr></thead>
+          <thead><tr><th data-i18n="Wiki:skills.col.stat">Stat</th><th data-i18n="Wiki:skills.col.value">Value</th></tr></thead>
           <tbody>
             <tr><td data-i18n="Morphs:damage">Damage</td><td>5</td></tr>
             <tr><td data-i18n="Morphs:range">Range</td><td>1</td></tr>
             <tr><td data-i18n="Morphs:cooldown">Cooldown</td><td>0,5s</td></tr>
+            <tr><td data-i18n="Morphs:speed">Speed</td><td>32</td></tr>
             <tr><td data-i18n="Morphs:criticalChance">Critical Chance</td><td>0%</td></tr>
             <tr><td data-i18n="Morphs:criticalDamage">Critical Damage</td><td>0%</td></tr>
             <tr><td data-i18n="Morphs:piercingAmount">Piercing Amount</td><td>0</td></tr>
@@ -32,40 +34,68 @@
           </tbody>
         </table>
       </div>
-      <h3>Morphs</h3>
+      <h3><span data-i18n="Wiki:skills.morphs">Morphs</span></h3>
       <div class="table-wrap">
         <table class="data-table">
-          <thead><tr><th>Stat</th><th>Effect</th><th>Cost</th></tr></thead>
+          <thead><tr><th data-i18n="Wiki:skills.col.stat">Stat</th><th data-i18n="Wiki:skills.col.effect">Effect</th><th data-i18n="Wiki:skills.col.cost">Cost</th></tr></thead>
           <tbody>
-            <tr><td data-i18n="Morphs:damage">Damage</td><td><strong>×110%</strong></td><td>25 Myc</td></tr>
-            <tr><td data-i18n="Morphs:criticalChance">Critical Chance</td><td><strong>+1%</strong></td><td>10 Myc</td></tr>
-            <tr><td data-i18n="Morphs:criticalDamage">Critical Damage</td><td><strong>+10%</strong></td><td>10 Myc</td></tr>
-            <tr><td data-i18n="Morphs:range">Range</td><td><strong>+0,5</strong></td><td>35 Myc</td></tr>
-            <tr><td data-i18n="Morphs:piercingAmount">Piercing Amount</td><td><strong>+1</strong></td><td>100 Myc</td></tr>
-            <tr><td data-i18n="Morphs:cooldown">Cooldown</td><td><strong>×90%</strong></td><td>50 Myc</td></tr>
+            <tr><td data-i18n="Morphs:damage">Damage</td><td><strong>×110%</strong></td><td>25 <span data-i18n="Resources:Mycelium.title">Mycelium</span></td></tr>
+            <tr><td data-i18n="Morphs:criticalChance">Critical Chance</td><td><strong>+1%</strong></td><td>10 <span data-i18n="Resources:Mycelium.title">Mycelium</span></td></tr>
+            <tr><td data-i18n="Morphs:criticalDamage">Critical Damage</td><td><strong>+10%</strong></td><td>10 <span data-i18n="Resources:Mycelium.title">Mycelium</span></td></tr>
+            <tr><td data-i18n="Morphs:range">Range</td><td><strong>+10%</strong></td><td>35 <span data-i18n="Resources:Mycelium.title">Mycelium</span></td></tr>
+            <tr><td data-i18n="Morphs:piercingAmount">Piercing Amount</td><td><strong>+1</strong></td><td>100 <span data-i18n="Resources:Mycelium.title">Mycelium</span></td></tr>
+            <tr><td data-i18n="Morphs:cooldown">Cooldown</td><td><strong>×90%</strong></td><td>50 <span data-i18n="Resources:Mycelium.title">Mycelium</span></td></tr>
           </tbody>
         </table>
       </div>
-      <h3>Evolutions</h3>
+      <h3><span data-i18n="Wiki:skills.progression.title">Evolution Path</span></h3>
+      <h4><span data-i18n="Wiki:skills.step.targeting">Targeting (chosen when buying)</span></h4>
       <ul class="perk-list">
-        <li><img class="icon-img icon-sm" src="icons/skills/sporeshot-evo-sniper.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Sporeshot_Evo_Sniper.title">Sniper</span></strong>: <span data-i18n="Evolutions:Sporeshot_Evo_Sniper.desc">A strong and precise shot.</span></li>
-        <li><img class="icon-img icon-sm" src="icons/skills/sporeshot-evo-minigun.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Sporeshot_Evo_Minigun.title">Quick Fire</span></strong>: <span data-i18n="Evolutions:Sporeshot_Evo_Minigun.desc">Projectiles spread slightly.</span></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/target-nearest-enemy.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="TargetingEvolutions:TargetNearestEnemy.title">Nearest</span></strong> <span class="badge badge-common"><span data-i18n="Wiki:skills.default">Default</span></span>: <span data-i18n="TargetingEvolutions:TargetNearestEnemy.desc">Aim at the nearest enemy.</span></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/target-highest-max-hp.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="TargetingEvolutions:TargetHighestMaxHP.title">Highest max HP</span></strong>: <span data-i18n="TargetingEvolutions:TargetHighestMaxHP.desc">Aim at the enemy with highest max HP.</span></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/target-flying-enemy.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="TargetingEvolutions:TargetFlyingEnemy.title">Flying</span></strong>: <span data-i18n="TargetingEvolutions:TargetFlyingEnemy.desc">Primarily targets flying enemies.</span></li>
       </ul>
-      <h3>Targeting Options</h3>
+      <h4><span data-i18n="Wiki:skills.step.evo1">Evolution 1</span></h4>
       <ul class="perk-list">
-        <li><strong><span data-i18n="TargetingEvolutions:TargetNearestEnemy.title">Nearest</span></strong>: <span data-i18n="TargetingEvolutions:TargetNearestEnemy.desc">Aim at the nearest enemy.</span></li>
-        <li><strong><span data-i18n="TargetingEvolutions:TargetFlyingEnemy.title">Flying</span></strong>: <span data-i18n="TargetingEvolutions:TargetFlyingEnemy.desc">Primarily targets flying enemies.</span></li>
-        <li><strong><span data-i18n="TargetingEvolutions:TargetHighestMaxHP.title">Highest max HP</span></strong>: <span data-i18n="TargetingEvolutions:TargetHighestMaxHP.desc">Aim at the enemy with highest max HP.</span></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/sporeshot-evo-sniper.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Sporeshot_Evo_Sniper.title">Sniper</span></strong>: <span data-i18n="Evolutions:Sporeshot_Evo_Sniper.desc">A strong and precise shot.</span> <em>(×200% <span data-i18n="Morphs:damage">Damage</span>, ×200% <span data-i18n="Morphs:cooldown">Cooldown</span>, +3 <span data-i18n="Morphs:piercingAmount">Piercing Amount</span>, +20% <span data-i18n="Morphs:range">Range</span>, ×200% <span data-i18n="Morphs:speed">Speed</span>)</em></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/sporeshot-evo-minigun.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Sporeshot_Evo_Minigun.title">Quick Fire</span></strong>: <span data-i18n="Evolutions:Sporeshot_Evo_Minigun.desc">Projectiles spread slightly.</span> <em>(×50% <span data-i18n="Morphs:cooldown">Cooldown</span>, ×110% <span data-i18n="Morphs:speed">Speed</span>)</em></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/sporeshot-evo-3.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Sporeshot_Evo_3.title">Shotgun</span></strong>: <span data-i18n="Evolutions:Sporeshot_Evo_3.desc">Heavy shots that knock enemies back.</span> <em>(-60% <span data-i18n="Morphs:range">Range</span>, ×125% <span data-i18n="Morphs:damage">Damage</span>, ×300% <span data-i18n="Morphs:criticalDamage">Critical Damage</span>, +5% <span data-i18n="Morphs:criticalChance">Critical Chance</span>)</em></li>
       </ul>
-    </div>
-    <div class="skill-block">
-      <h2><img class="icon-img icon-md" src="icons/skills/thorns.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <span data-i18n="Skills:thorns.title">Thorns</span> <span class="badge"><img class="icon-img icon-sm" src="icons/skills/target-nearest-enemy.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <span data-i18n="TargetingEvolutions:TargetNearestEnemy.title">Nearest</span></span></h2>
-      <p><span data-i18n="Skills:thorns.desc">Summons thorny growths from the ground that strike nearby enemies.</span></p>
-      <p>Price: 100 Mycelium</p>
-      <h3>Base Stats</h3>
+      <h4><span data-i18n="Wiki:skills.step.evo2">Evolution 2</span></h4>
+      <ul class="perk-list">
+        <li><img class="icon-img icon-sm" src="icons/skills/sporeshot-evo2-ricochet.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Sporeshot_Evo2_Ricochet.title">Ricochet Split</span></strong>: <span data-i18n="Evolutions:Sporeshot_Evo2_Ricochet.desc">On the first enemy hit, the shot splits into two smaller projectiles that fly onward at an angle, each dealing a fraction of the damage.</span></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/sporeshot-evo2-damage-per-pierce.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Sporeshot_Evo2_DamagePerPierce.title">Momentum</span></strong>: <span data-i18n="Evolutions:Sporeshot_Evo2_DamagePerPierce.desc">Each enemy already pierced increases the shot's damage, growing stronger the deeper it travels.</span></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/sporeshot-evo2-aoe-explosion.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Sporeshot_Evo2_AoeExplosion.title">Blast Rounds</span></strong>: <span data-i18n="Evolutions:Sporeshot_Evo2_AoeExplosion.desc">Every enemy hit triggers a small explosion at the impact point, damaging nearby enemies.</span></li>
+      </ul>
+      <h4><span data-i18n="Wiki:skills.step.effect">Effect Evolution (pick one)</span></h4>
+      <ul class="perk-list">
+        <li><img class="icon-img icon-sm" src="icons/skills/evolution-2-dot.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Evolution_2_DOT.title">Poison</span></strong>: <span data-i18n="Evolutions:Evolution_2_DOT.desc">Deals a portion of the damage to the enemy over time.</span> <em>(10 <span data-i18n="Evolutions:Evolution_2_DOT.effect">Ticks at 20% Damage</span>)</em></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/evolution-2-slow.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Evolution_2_Slow.title">Spore Freeze</span></strong>: <span data-i18n="Evolutions:Evolution_2_Slow.desc">Apply Slow to enemies.</span> <em>(40% <span data-i18n="Evolutions:Evolution_2_Slow.effect">Slow</span> (1s))</em></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/evolution-2-vampire.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Evolution_2_Vampire.title">Vampire</span></strong>: <span data-i18n="Evolutions:Evolution_2_Vampire.desc">Sacrifices 35% damage to convert a portion of it into healing.</span> <em>(0,55% <span data-i18n="Evolutions:Evolution_2_Vampire.effect">Lifesteal</span>)</em></li>
+      </ul>
+      <h4><span data-i18n="Wiki:skills.step.stats">Stat Evolutions (endless)</span></h4>
       <div class="table-wrap">
         <table class="data-table">
-          <thead><tr><th>Stat</th><th>Value</th></tr></thead>
+          <thead><tr><th data-i18n="Wiki:skills.col.stat">Stat</th><th data-i18n="Wiki:skills.col.perPick">Per pick</th></tr></thead>
+          <tbody>
+            <tr><td data-i18n="Morphs:damage">Damage</td><td><strong>×130%</strong></td></tr>
+            <tr><td data-i18n="Morphs:range">Range</td><td><strong>×120%</strong></td></tr>
+            <tr><td data-i18n="Morphs:cooldown">Cooldown</td><td><strong>×85%</strong></td></tr>
+            <tr><td data-i18n="Morphs:criticalChance">Critical Chance</td><td><strong>+5%</strong></td></tr>
+            <tr><td data-i18n="Morphs:criticalDamage">Critical Damage</td><td><strong>+20%</strong></td></tr>
+            <tr><td data-i18n="Morphs:piercingAmount">Piercing Amount</td><td><strong>+1</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div class="skill-block">
+      <h2><img class="icon-img icon-md" src="icons/skills/thorns.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <span data-i18n="Skills:thorns.title">Thorns</span></h2>
+      <p><span data-i18n="Skills:thorns.desc">Summons thorny growths from the ground that strike nearby enemies.</span></p>
+      <p><span data-i18n="Wiki:skills.price" data-i18n-args="[&quot;100&quot;]">Price: 100 Mycelium</span></p>
+      <h3><span data-i18n="Wiki:skills.baseStats">Base Stats</span></h3>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th data-i18n="Wiki:skills.col.stat">Stat</th><th data-i18n="Wiki:skills.col.value">Value</th></tr></thead>
           <tbody>
             <tr><td data-i18n="Morphs:damage">Damage</td><td>9</td></tr>
             <tr><td data-i18n="Morphs:cooldown">Cooldown</td><td>1s</td></tr>
@@ -75,39 +105,65 @@
           </tbody>
         </table>
       </div>
-      <h3>Morphs</h3>
+      <h3><span data-i18n="Wiki:skills.morphs">Morphs</span></h3>
       <div class="table-wrap">
         <table class="data-table">
-          <thead><tr><th>Stat</th><th>Effect</th><th>Cost</th></tr></thead>
+          <thead><tr><th data-i18n="Wiki:skills.col.stat">Stat</th><th data-i18n="Wiki:skills.col.effect">Effect</th><th data-i18n="Wiki:skills.col.cost">Cost</th></tr></thead>
           <tbody>
-            <tr><td data-i18n="Morphs:damage">Damage</td><td><strong>×110%</strong></td><td>25 Myc</td></tr>
-            <tr><td data-i18n="Morphs:criticalChance">Critical Chance</td><td><strong>+1%</strong></td><td>10 Myc</td></tr>
-            <tr><td data-i18n="Morphs:criticalDamage">Critical Damage</td><td><strong>+10%</strong></td><td>10 Myc</td></tr>
-            <tr><td data-i18n="Morphs:cooldown">Cooldown</td><td><strong>×90%</strong></td><td>50 Myc</td></tr>
-            <tr><td data-i18n="Morphs:targetAmount">Target Amount</td><td><strong>+1</strong></td><td>100 Myc</td></tr>
+            <tr><td data-i18n="Morphs:damage">Damage</td><td><strong>×110%</strong></td><td>25 <span data-i18n="Resources:Mycelium.title">Mycelium</span></td></tr>
+            <tr><td data-i18n="Morphs:criticalChance">Critical Chance</td><td><strong>+1%</strong></td><td>10 <span data-i18n="Resources:Mycelium.title">Mycelium</span></td></tr>
+            <tr><td data-i18n="Morphs:criticalDamage">Critical Damage</td><td><strong>+10%</strong></td><td>10 <span data-i18n="Resources:Mycelium.title">Mycelium</span></td></tr>
+            <tr><td data-i18n="Morphs:cooldown">Cooldown</td><td><strong>×90%</strong></td><td>50 <span data-i18n="Resources:Mycelium.title">Mycelium</span></td></tr>
+            <tr><td data-i18n="Morphs:targetAmount">Target Amount</td><td><strong>+1</strong></td><td>100 <span data-i18n="Resources:Mycelium.title">Mycelium</span></td></tr>
           </tbody>
         </table>
       </div>
-      <h3>Evolutions</h3>
+      <h3><span data-i18n="Wiki:skills.progression.title">Evolution Path</span></h3>
+      <h4><span data-i18n="Wiki:skills.step.targeting">Targeting (chosen when buying)</span></h4>
       <ul class="perk-list">
-        <li><img class="icon-img icon-sm" src="icons/skills/thorn-evo-big-thorn.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Thorn_Evo_BigThorn.title">Big Thorn</span></strong>: <span data-i18n="Evolutions:Thorn_Evo_BigThorn.desc">A dangerous thorn.</span></li>
-        <li><img class="icon-img icon-sm" src="icons/skills/thorn-evo-thorn-field.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Thorn_Evo_ThornField.title">Thorn Field</span></strong>: <span data-i18n="Evolutions:Thorn_Evo_ThornField.desc">Spawns several thorns.</span></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/target-nearest-enemy.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="TargetingEvolutions:TargetNearestEnemy.title">Nearest</span></strong> <span class="badge badge-common"><span data-i18n="Wiki:skills.default">Default</span></span>: <span data-i18n="TargetingEvolutions:TargetNearestEnemy.desc">Aim at the nearest enemy.</span></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/target-highest-max-hp.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="TargetingEvolutions:TargetHighestMaxHP.title">Highest max HP</span></strong>: <span data-i18n="TargetingEvolutions:TargetHighestMaxHP.desc">Aim at the enemy with highest max HP.</span></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/target-lowest-hp.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="TargetingEvolutions:TargetLowestHP.title">Lowest HP</span></strong>: <span data-i18n="TargetingEvolutions:TargetLowestHP.desc">Aim at the enemy with lowest HP.</span></li>
       </ul>
-      <h3>Targeting Options</h3>
+      <h4><span data-i18n="Wiki:skills.step.evo1">Evolution 1</span></h4>
       <ul class="perk-list">
-        <li><strong><span data-i18n="TargetingEvolutions:TargetNearestEnemy.title">Nearest</span></strong>: <span data-i18n="TargetingEvolutions:TargetNearestEnemy.desc">Aim at the nearest enemy.</span></li>
-        <li><strong><span data-i18n="TargetingEvolutions:TargetLowestHP.title">Lowest HP</span></strong>: <span data-i18n="TargetingEvolutions:TargetLowestHP.desc">Aim at the enemy with lowest HP.</span></li>
-        <li><strong><span data-i18n="TargetingEvolutions:TargetHighestMaxHP.title">Highest max HP</span></strong>: <span data-i18n="TargetingEvolutions:TargetHighestMaxHP.desc">Aim at the enemy with highest max HP.</span></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/thorn-evo-big-thorn.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Thorn_Evo_BigThorn.title">Big Thorn</span></strong>: <span data-i18n="Evolutions:Thorn_Evo_BigThorn.desc">A dangerous thorn.</span> <em>(+75% <span data-i18n="Morphs:damage">Damage</span>, +5% <span data-i18n="Morphs:criticalChance">Critical Chance</span>, +75% <span data-i18n="Morphs:criticalDamage">Critical Damage</span>)</em></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/thorn-evo-thorn-field.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Thorn_Evo_ThornField.title">Thorn Field</span></strong>: <span data-i18n="Evolutions:Thorn_Evo_ThornField.desc">Spawns several thorns.</span> <em>(×75% <span data-i18n="Morphs:cooldown">Cooldown</span>, +3 <span data-i18n="Morphs:targetAmount">Target Amount</span>)</em></li>
       </ul>
-    </div>
-    <div class="skill-block">
-      <h2><img class="icon-img icon-md" src="icons/skills/spores.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <span data-i18n="Skills:spores.title">Spores</span> <span class="badge"><img class="icon-img icon-sm" src="icons/skills/bonus-vs-ground.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <span data-i18n="TargetingEvolutions:BonusVsGround.title">Ground Damage</span></span></h2>
-      <p><span data-i18n="Skills:spores.desc">Emits a spore-filled aura around the player, dealing periodic damage to nearby enemies.</span></p>
-      <p>Price: 100 Mycelium</p>
-      <h3>Base Stats</h3>
+      <h4><span data-i18n="Wiki:skills.step.evo2">Evolution 2</span></h4>
+      <ul class="perk-list">
+        <li><img class="icon-img icon-sm" src="icons/skills/thorn-evo2-kill-fires-thorns.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Thorn_Evo2_KillFiresThorns.title">Thorn Burst</span></strong>: <span data-i18n="Evolutions:Thorn_Evo2_KillFiresThorns.desc">Every attack also fires a ring of thorn projectiles outward in all directions.</span></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/thorn-evo2-seed-trap.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Thorn_Evo2_SeedTrap.title">Seed Trap</span></strong>: <span data-i18n="Evolutions:Thorn_Evo2_SeedTrap.desc">Plants a stationary trap that damages and slows enemies who wander into it.</span></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/thorn-evo2-kill-leaves-mycelium.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Thorn_Evo2_KillLeavesMycelium.title">Fungal Remains</span></strong>: <span data-i18n="Evolutions:Thorn_Evo2_KillLeavesMycelium.desc">Enemies killed by Thorns leave behind Mycelium.</span></li>
+      </ul>
+      <h4><span data-i18n="Wiki:skills.step.effect">Effect Evolution (pick one)</span></h4>
+      <ul class="perk-list">
+        <li><img class="icon-img icon-sm" src="icons/skills/evolution-2-dot.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Evolution_2_DOT.title">Poison</span></strong>: <span data-i18n="Evolutions:Evolution_2_DOT.desc">Deals a portion of the damage to the enemy over time.</span> <em>(10 <span data-i18n="Evolutions:Evolution_2_DOT.effect">Ticks at 20% Damage</span>)</em></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/evolution-2-slow.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Evolution_2_Slow.title">Spore Freeze</span></strong>: <span data-i18n="Evolutions:Evolution_2_Slow.desc">Apply Slow to enemies.</span> <em>(35% <span data-i18n="Evolutions:Evolution_2_Slow.effect">Slow</span> (1s))</em></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/evolution-2-vampire.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Evolution_2_Vampire.title">Vampire</span></strong>: <span data-i18n="Evolutions:Evolution_2_Vampire.desc">Sacrifices 35% damage to convert a portion of it into healing.</span> <em>(0,55% <span data-i18n="Evolutions:Evolution_2_Vampire.effect">Lifesteal</span>)</em></li>
+      </ul>
+      <h4><span data-i18n="Wiki:skills.step.stats">Stat Evolutions (endless)</span></h4>
       <div class="table-wrap">
         <table class="data-table">
-          <thead><tr><th>Stat</th><th>Value</th></tr></thead>
+          <thead><tr><th data-i18n="Wiki:skills.col.stat">Stat</th><th data-i18n="Wiki:skills.col.perPick">Per pick</th></tr></thead>
+          <tbody>
+            <tr><td data-i18n="Morphs:damage">Damage</td><td><strong>×130%</strong></td></tr>
+            <tr><td data-i18n="Morphs:cooldown">Cooldown</td><td><strong>×85%</strong></td></tr>
+            <tr><td data-i18n="Morphs:criticalChance">Critical Chance</td><td><strong>+5%</strong></td></tr>
+            <tr><td data-i18n="Morphs:criticalDamage">Critical Damage</td><td><strong>+20%</strong></td></tr>
+            <tr><td data-i18n="Morphs:targetAmount">Target Amount</td><td><strong>+1</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div class="skill-block">
+      <h2><img class="icon-img icon-md" src="icons/skills/spores.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <span data-i18n="Skills:spores.title">Spores</span></h2>
+      <p><span data-i18n="Skills:spores.desc">Emits a spore-filled aura around the player, dealing periodic damage to nearby enemies.</span></p>
+      <p><span data-i18n="Wiki:skills.price" data-i18n-args="[&quot;100&quot;]">Price: 100 Mycelium</span></p>
+      <h3><span data-i18n="Wiki:skills.baseStats">Base Stats</span></h3>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th data-i18n="Wiki:skills.col.stat">Stat</th><th data-i18n="Wiki:skills.col.value">Value</th></tr></thead>
           <tbody>
             <tr><td data-i18n="Morphs:damage">Damage</td><td>3</td></tr>
             <tr><td data-i18n="Morphs:cooldown">Cooldown</td><td>1,5s</td></tr>
@@ -117,40 +173,66 @@
           </tbody>
         </table>
       </div>
-      <h3>Morphs</h3>
+      <h3><span data-i18n="Wiki:skills.morphs">Morphs</span></h3>
       <div class="table-wrap">
         <table class="data-table">
-          <thead><tr><th>Stat</th><th>Effect</th><th>Cost</th></tr></thead>
+          <thead><tr><th data-i18n="Wiki:skills.col.stat">Stat</th><th data-i18n="Wiki:skills.col.effect">Effect</th><th data-i18n="Wiki:skills.col.cost">Cost</th></tr></thead>
           <tbody>
-            <tr><td data-i18n="Morphs:damage">Damage</td><td><strong>×110%</strong></td><td>25 Myc</td></tr>
-            <tr><td data-i18n="Morphs:criticalChance">Critical Chance</td><td><strong>+1%</strong></td><td>10 Myc</td></tr>
-            <tr><td data-i18n="Morphs:criticalDamage">Critical Damage</td><td><strong>+10%</strong></td><td>10 Myc</td></tr>
-            <tr><td data-i18n="Morphs:effectRadius">Effect Radius</td><td><strong>+1,25</strong></td><td>100 Myc</td></tr>
-            <tr><td data-i18n="Morphs:cooldown">Cooldown</td><td><strong>×90%</strong></td><td>50 Myc</td></tr>
+            <tr><td data-i18n="Morphs:damage">Damage</td><td><strong>×110%</strong></td><td>25 <span data-i18n="Resources:Mycelium.title">Mycelium</span></td></tr>
+            <tr><td data-i18n="Morphs:criticalChance">Critical Chance</td><td><strong>+1%</strong></td><td>10 <span data-i18n="Resources:Mycelium.title">Mycelium</span></td></tr>
+            <tr><td data-i18n="Morphs:criticalDamage">Critical Damage</td><td><strong>+10%</strong></td><td>10 <span data-i18n="Resources:Mycelium.title">Mycelium</span></td></tr>
+            <tr><td data-i18n="Morphs:effectRadius">Effect Radius</td><td><strong>+1,25</strong></td><td>100 <span data-i18n="Resources:Mycelium.title">Mycelium</span></td></tr>
+            <tr><td data-i18n="Morphs:cooldown">Cooldown</td><td><strong>×90%</strong></td><td>50 <span data-i18n="Resources:Mycelium.title">Mycelium</span></td></tr>
           </tbody>
         </table>
       </div>
-      <h3>Evolutions</h3>
+      <h3><span data-i18n="Wiki:skills.progression.title">Evolution Path</span></h3>
+      <h4><span data-i18n="Wiki:skills.step.targeting">Targeting (chosen when buying)</span></h4>
+      <ul class="perk-list">
+        <li><img class="icon-img icon-sm" src="icons/skills/bonus-vs-ground.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="TargetingEvolutions:BonusVsGround.title">Ground Damage</span></strong> <span class="badge badge-common"><span data-i18n="Wiki:skills.default">Default</span></span>: <span data-i18n="TargetingEvolutions:BonusVsGround.desc">Deals more damage to ground enemies.</span></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/bonus-vs-flying.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="TargetingEvolutions:BonusVsFlying.title">Flying Damage</span></strong>: <span data-i18n="TargetingEvolutions:BonusVsFlying.desc">Deals more damage to flying enemies.</span></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/bonus-vs-elite.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="TargetingEvolutions:BonusVsElite.title">Elite Damage</span></strong>: <span data-i18n="TargetingEvolutions:BonusVsElite.desc">Deals more damage to elite and boss enemies.</span></li>
+      </ul>
+      <h4><span data-i18n="Wiki:skills.step.evo1">Evolution 1</span></h4>
       <ul class="perk-list">
         <li><img class="icon-img icon-sm" src="icons/skills/spores-evo-1.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Spores_Evo_1.title">Safety Spores</span></strong>: <span data-i18n="Evolutions:Spores_Evo_1.desc">Reduces range by 50% at full health, but increases it by up to 50% when health is missing.</span></li>
-        <li><img class="icon-img icon-sm" src="icons/skills/spores-evo-2.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Spores_Evo_2.title">Risky Spores</span></strong>: <span data-i18n="Evolutions:Spores_Evo_2.desc">Closer enemies take 200% damage, but those further away take 50%.</span></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/spores-evo-2.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Spores_Evo_2.title">Risky Spores</span></strong>: <span data-i18n="Evolutions:Spores_Evo_2.desc">Closer enemies take 200% damage, but those further away take 50%.</span> <em>(+75% <span data-i18n="Morphs:criticalDamage">Critical Damage</span>)</em></li>
         <li><img class="icon-img icon-sm" src="icons/skills/spores-evo-3.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Spores_Evo_3.title">Charge Spores</span></strong>: <span data-i18n="Evolutions:Spores_Evo_3.desc">Causes knockback and double damage every 4th tick.</span></li>
       </ul>
-      <h3>Targeting Options</h3>
+      <h4><span data-i18n="Wiki:skills.step.evo2">Evolution 2</span></h4>
       <ul class="perk-list">
-        <li><strong><span data-i18n="TargetingEvolutions:BonusVsGround.title">Ground Damage</span></strong>: <span data-i18n="TargetingEvolutions:BonusVsGround.desc">Deals more damage to ground enemies.</span></li>
-        <li><strong><span data-i18n="TargetingEvolutions:BonusVsFlying.title">Flying Damage</span></strong>: <span data-i18n="TargetingEvolutions:BonusVsFlying.desc">Deals more damage to flying enemies.</span></li>
-        <li><strong><span data-i18n="TargetingEvolutions:BonusVsElite.title">Elite Damage</span></strong>: <span data-i18n="TargetingEvolutions:BonusVsElite.desc">Deals more damage to elite and boss enemies.</span></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/spores-evo2-nearby-heal.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Spores_Evo2_NearbyHeal.title">Restorative Spores</span></strong>: <span data-i18n="Evolutions:Spores_Evo2_NearbyHeal.desc">The spore aura also heals all nearby players over time.</span></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/spores-evo2-sleep-or-confuse.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Spores_Evo2_SleepOrConfuse.title">Disorient</span></strong>: <span data-i18n="Evolutions:Spores_Evo2_SleepOrConfuse.desc">Enemies hit by the aura stagger around in confusion for a moment and cannot attack.</span></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/spores-evo2-mycelium-collect-chance.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Spores_Evo2_MyceliumCollectChance.title">Spore Harvest</span></strong>: <span data-i18n="Evolutions:Spores_Evo2_MyceliumCollectChance.desc">The aura has a chance to automatically collect nearby Mycelium.</span></li>
       </ul>
-    </div>
-    <div class="skill-block">
-      <h2><img class="icon-img icon-md" src="icons/skills/boomerang.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <span data-i18n="Skills:boomerang.title">Boomerang</span> <span class="badge"><img class="icon-img icon-sm" src="icons/skills/bonus-vs-flying.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <span data-i18n="TargetingEvolutions:BonusVsFlying.title">Flying Damage</span></span></h2>
-      <p><span data-i18n="Skills:boomerang.desc">Throws thorny boomerang projectiles from the player, hitting anything in their path.</span></p>
-      <p>Price: 100 Mycelium</p>
-      <h3>Base Stats</h3>
+      <h4><span data-i18n="Wiki:skills.step.effect">Effect Evolution (pick one)</span></h4>
+      <ul class="perk-list">
+        <li><img class="icon-img icon-sm" src="icons/skills/evolution-2-dot.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Evolution_2_DOT.title">Poison</span></strong>: <span data-i18n="Evolutions:Evolution_2_DOT.desc">Deals a portion of the damage to the enemy over time.</span> <em>(10 <span data-i18n="Evolutions:Evolution_2_DOT.effect">Ticks at 20% Damage</span>)</em></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/evolution-2-slow.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Evolution_2_Slow.title">Spore Freeze</span></strong>: <span data-i18n="Evolutions:Evolution_2_Slow.desc">Apply Slow to enemies.</span> <em>(30% <span data-i18n="Evolutions:Evolution_2_Slow.effect">Slow</span> (1s))</em></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/evolution-2-vampire.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Evolution_2_Vampire.title">Vampire</span></strong>: <span data-i18n="Evolutions:Evolution_2_Vampire.desc">Sacrifices 35% damage to convert a portion of it into healing.</span> <em>(0,55% <span data-i18n="Evolutions:Evolution_2_Vampire.effect">Lifesteal</span>)</em></li>
+      </ul>
+      <h4><span data-i18n="Wiki:skills.step.stats">Stat Evolutions (endless)</span></h4>
       <div class="table-wrap">
         <table class="data-table">
-          <thead><tr><th>Stat</th><th>Value</th></tr></thead>
+          <thead><tr><th data-i18n="Wiki:skills.col.stat">Stat</th><th data-i18n="Wiki:skills.col.perPick">Per pick</th></tr></thead>
+          <tbody>
+            <tr><td data-i18n="Morphs:damage">Damage</td><td><strong>×130%</strong></td></tr>
+            <tr><td data-i18n="Morphs:cooldown">Cooldown</td><td><strong>×85%</strong></td></tr>
+            <tr><td data-i18n="Morphs:criticalChance">Critical Chance</td><td><strong>+5%</strong></td></tr>
+            <tr><td data-i18n="Morphs:criticalDamage">Critical Damage</td><td><strong>+20%</strong></td></tr>
+            <tr><td data-i18n="Morphs:effectRadius">Effect Radius</td><td><strong>×120%</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div class="skill-block">
+      <h2><img class="icon-img icon-md" src="icons/skills/boomerang.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <span data-i18n="Skills:boomerang.title">Boomerang</span></h2>
+      <p><span data-i18n="Skills:boomerang.desc">Throws thorny boomerang projectiles from the player, hitting anything in their path.</span></p>
+      <p><span data-i18n="Wiki:skills.price" data-i18n-args="[&quot;100&quot;]">Price: 100 Mycelium</span></p>
+      <h3><span data-i18n="Wiki:skills.baseStats">Base Stats</span></h3>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th data-i18n="Wiki:skills.col.stat">Stat</th><th data-i18n="Wiki:skills.col.value">Value</th></tr></thead>
           <tbody>
             <tr><td data-i18n="Morphs:damage">Damage</td><td>6</td></tr>
             <tr><td data-i18n="Morphs:speed">Speed</td><td>150</td></tr>
@@ -160,40 +242,66 @@
           </tbody>
         </table>
       </div>
-      <h3>Morphs</h3>
+      <h3><span data-i18n="Wiki:skills.morphs">Morphs</span></h3>
       <div class="table-wrap">
         <table class="data-table">
-          <thead><tr><th>Stat</th><th>Effect</th><th>Cost</th></tr></thead>
+          <thead><tr><th data-i18n="Wiki:skills.col.stat">Stat</th><th data-i18n="Wiki:skills.col.effect">Effect</th><th data-i18n="Wiki:skills.col.cost">Cost</th></tr></thead>
           <tbody>
-            <tr><td data-i18n="Morphs:damage">Damage</td><td><strong>×110%</strong></td><td>25 Myc</td></tr>
-            <tr><td data-i18n="Morphs:criticalChance">Critical Chance</td><td><strong>+1%</strong></td><td>10 Myc</td></tr>
-            <tr><td data-i18n="Morphs:criticalDamage">Critical Damage</td><td><strong>+10%</strong></td><td>10 Myc</td></tr>
-            <tr><td data-i18n="Morphs:speed">Speed</td><td><strong>+10</strong></td><td>50 Myc</td></tr>
-            <tr><td data-i18n="Morphs:entityAmount">Spawn Count</td><td><strong>+1</strong></td><td>100 Myc</td></tr>
+            <tr><td data-i18n="Morphs:damage">Damage</td><td><strong>×110%</strong></td><td>25 <span data-i18n="Resources:Mycelium.title">Mycelium</span></td></tr>
+            <tr><td data-i18n="Morphs:criticalChance">Critical Chance</td><td><strong>+1%</strong></td><td>10 <span data-i18n="Resources:Mycelium.title">Mycelium</span></td></tr>
+            <tr><td data-i18n="Morphs:criticalDamage">Critical Damage</td><td><strong>+10%</strong></td><td>10 <span data-i18n="Resources:Mycelium.title">Mycelium</span></td></tr>
+            <tr><td data-i18n="Morphs:speed">Speed</td><td><strong>+10</strong></td><td>50 <span data-i18n="Resources:Mycelium.title">Mycelium</span></td></tr>
+            <tr><td data-i18n="Morphs:entityAmount">Spawn Count</td><td><strong>+1</strong></td><td>100 <span data-i18n="Resources:Mycelium.title">Mycelium</span></td></tr>
           </tbody>
         </table>
       </div>
-      <h3>Evolutions</h3>
+      <h3><span data-i18n="Wiki:skills.progression.title">Evolution Path</span></h3>
+      <h4><span data-i18n="Wiki:skills.step.targeting">Targeting (chosen when buying)</span></h4>
       <ul class="perk-list">
-        <li><img class="icon-img icon-sm" src="icons/skills/boomerang-evo-1.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Boomerang_Evo_1.title">Big Boo'rang</span></strong>: <span data-i18n="Evolutions:Boomerang_Evo_1.desc">Increased size.</span></li>
-        <li><img class="icon-img icon-sm" src="icons/skills/boomerang-evo-3.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Boomerang_Evo_3.title">Triple Boomerang</span></strong>: <span data-i18n="Evolutions:Boomerang_Evo_3.desc">Adds three boomerangs.</span></li>
-        <li><img class="icon-img icon-sm" src="icons/skills/boomerang-evo-4.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Boomerang_Evo_4.title">Small Orbit</span></strong>: <span data-i18n="Evolutions:Boomerang_Evo_4.desc">Boomerangs fly close to the player.</span></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/bonus-vs-ground.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="TargetingEvolutions:BonusVsGround.title">Ground Damage</span></strong>: <span data-i18n="TargetingEvolutions:BonusVsGround.desc">Deals more damage to ground enemies.</span></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/bonus-vs-flying.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="TargetingEvolutions:BonusVsFlying.title">Flying Damage</span></strong> <span class="badge badge-common"><span data-i18n="Wiki:skills.default">Default</span></span>: <span data-i18n="TargetingEvolutions:BonusVsFlying.desc">Deals more damage to flying enemies.</span></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/bonus-vs-elite.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="TargetingEvolutions:BonusVsElite.title">Elite Damage</span></strong>: <span data-i18n="TargetingEvolutions:BonusVsElite.desc">Deals more damage to elite and boss enemies.</span></li>
       </ul>
-      <h3>Targeting Options</h3>
+      <h4><span data-i18n="Wiki:skills.step.evo1">Evolution 1</span></h4>
       <ul class="perk-list">
-        <li><strong><span data-i18n="TargetingEvolutions:BonusVsFlying.title">Flying Damage</span></strong>: <span data-i18n="TargetingEvolutions:BonusVsFlying.desc">Deals more damage to flying enemies.</span></li>
-        <li><strong><span data-i18n="TargetingEvolutions:BonusVsGround.title">Ground Damage</span></strong>: <span data-i18n="TargetingEvolutions:BonusVsGround.desc">Deals more damage to ground enemies.</span></li>
-        <li><strong><span data-i18n="TargetingEvolutions:BonusVsElite.title">Elite Damage</span></strong>: <span data-i18n="TargetingEvolutions:BonusVsElite.desc">Deals more damage to elite and boss enemies.</span></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/boomerang-evo-1.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Boomerang_Evo_1.title">Big Boo'rang</span></strong>: <span data-i18n="Evolutions:Boomerang_Evo_1.desc">Increased size.</span> <em>(×120 <span data-i18n="Morphs:effectRadius">Effect Radius</span>)</em></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/boomerang-evo-3.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Boomerang_Evo_3.title">Double Boomerang</span></strong>: <span data-i18n="Evolutions:Boomerang_Evo_3.desc">Adds two boomerangs.</span> <em>(+2 <span data-i18n="Morphs:entityAmount">Spawn Count</span>)</em></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/boomerang-evo-4.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Boomerang_Evo_4.title">Small Orbit</span></strong>: <span data-i18n="Evolutions:Boomerang_Evo_4.desc">Boomerangs fly close to the player.</span> <em>(×130% <span data-i18n="Morphs:speed">Speed</span>, ×120% <span data-i18n="Morphs:damage">Damage</span>)</em></li>
       </ul>
-    </div>
-    <div class="skill-block">
-      <h2><img class="icon-img icon-md" src="icons/skills/pinecone-rain.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <span data-i18n="Skills:pineconeRain.title">Pinecone Rain</span> <span class="badge"><img class="icon-img icon-sm" src="icons/skills/target-furthest-enemy.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <span data-i18n="TargetingEvolutions:TargetFurthestEnemy.title">Furthest</span></span></h2>
-      <p><span data-i18n="Skills:pineconeRain.desc">Calls down a pinecone meteor from the sky that targets an enemy and deals area damage on impact.</span></p>
-      <p>Price: 100 Mycelium</p>
-      <h3>Base Stats</h3>
+      <h4><span data-i18n="Wiki:skills.step.evo2">Evolution 2</span></h4>
+      <ul class="perk-list">
+        <li><img class="icon-img icon-sm" src="icons/skills/boomerang-evo2-mycelium-damage-tradeoff.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Boomerang_Evo2_MyceliumDamageTradeoff.title">Mycelium Infusion</span></strong>: <span data-i18n="Evolutions:Boomerang_Evo2_MyceliumDamageTradeoff.desc">The boomerang collects Mycelium pickups along its flight and gains bonus damage.</span></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/boomerang-evo2-ricochet-shuriken.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Boomerang_Evo2_RicochetShuriken.title">Shuriken Fan</span></strong>: <span data-i18n="Evolutions:Boomerang_Evo2_RicochetShuriken.desc">Every hit releases a fan of small spinning shuriken.</span></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/boomerang-evo2-sticky-explosion.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Boomerang_Evo2_StickyExplosion.title">Sticky Charge</span></strong>: <span data-i18n="Evolutions:Boomerang_Evo2_StickyExplosion.desc">Hits have a chance to trigger a small explosion.</span></li>
+      </ul>
+      <h4><span data-i18n="Wiki:skills.step.effect">Effect Evolution (pick one)</span></h4>
+      <ul class="perk-list">
+        <li><img class="icon-img icon-sm" src="icons/skills/evolution-2-dot.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Evolution_2_DOT.title">Poison</span></strong>: <span data-i18n="Evolutions:Evolution_2_DOT.desc">Deals a portion of the damage to the enemy over time.</span> <em>(10 <span data-i18n="Evolutions:Evolution_2_DOT.effect">Ticks at 20% Damage</span>)</em></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/evolution-2-slow.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Evolution_2_Slow.title">Spore Freeze</span></strong>: <span data-i18n="Evolutions:Evolution_2_Slow.desc">Apply Slow to enemies.</span> <em>(40% <span data-i18n="Evolutions:Evolution_2_Slow.effect">Slow</span> (1s))</em></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/evolution-2-vampire.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Evolution_2_Vampire.title">Vampire</span></strong>: <span data-i18n="Evolutions:Evolution_2_Vampire.desc">Sacrifices 35% damage to convert a portion of it into healing.</span> <em>(0,55% <span data-i18n="Evolutions:Evolution_2_Vampire.effect">Lifesteal</span>)</em></li>
+      </ul>
+      <h4><span data-i18n="Wiki:skills.step.stats">Stat Evolutions (endless)</span></h4>
       <div class="table-wrap">
         <table class="data-table">
-          <thead><tr><th>Stat</th><th>Value</th></tr></thead>
+          <thead><tr><th data-i18n="Wiki:skills.col.stat">Stat</th><th data-i18n="Wiki:skills.col.perPick">Per pick</th></tr></thead>
+          <tbody>
+            <tr><td data-i18n="Morphs:damage">Damage</td><td><strong>×130%</strong></td></tr>
+            <tr><td data-i18n="Morphs:speed">Speed</td><td><strong>×120%</strong></td></tr>
+            <tr><td data-i18n="Morphs:criticalChance">Critical Chance</td><td><strong>+5%</strong></td></tr>
+            <tr><td data-i18n="Morphs:criticalDamage">Critical Damage</td><td><strong>+20%</strong></td></tr>
+            <tr><td data-i18n="Morphs:entityAmount">Spawn Count</td><td><strong>+1</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div class="skill-block">
+      <h2><img class="icon-img icon-md" src="icons/skills/pinecone-rain.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <span data-i18n="Skills:pineconeRain.title">Pinecone Rain</span></h2>
+      <p><span data-i18n="Skills:pineconeRain.desc">Calls down a pinecone meteor from the sky that targets an enemy and deals area damage on impact.</span></p>
+      <p><span data-i18n="Wiki:skills.price" data-i18n-args="[&quot;100&quot;]">Price: 100 Mycelium</span></p>
+      <h3><span data-i18n="Wiki:skills.baseStats">Base Stats</span></h3>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th data-i18n="Wiki:skills.col.stat">Stat</th><th data-i18n="Wiki:skills.col.value">Value</th></tr></thead>
           <tbody>
             <tr><td data-i18n="Morphs:damage">Damage</td><td>6</td></tr>
             <tr><td data-i18n="Morphs:cooldown">Cooldown</td><td>2s</td></tr>
@@ -203,40 +311,66 @@
           </tbody>
         </table>
       </div>
-      <h3>Morphs</h3>
+      <h3><span data-i18n="Wiki:skills.morphs">Morphs</span></h3>
       <div class="table-wrap">
         <table class="data-table">
-          <thead><tr><th>Stat</th><th>Effect</th><th>Cost</th></tr></thead>
+          <thead><tr><th data-i18n="Wiki:skills.col.stat">Stat</th><th data-i18n="Wiki:skills.col.effect">Effect</th><th data-i18n="Wiki:skills.col.cost">Cost</th></tr></thead>
           <tbody>
-            <tr><td data-i18n="Morphs:damage">Damage</td><td><strong>×110%</strong></td><td>25 Myc</td></tr>
-            <tr><td data-i18n="Morphs:criticalChance">Critical Chance</td><td><strong>+1%</strong></td><td>10 Myc</td></tr>
-            <tr><td data-i18n="Morphs:criticalDamage">Critical Damage</td><td><strong>+10%</strong></td><td>10 Myc</td></tr>
-            <tr><td data-i18n="Morphs:explosionRange">Explosion Range</td><td><strong>+0,75</strong></td><td>75 Myc</td></tr>
-            <tr><td data-i18n="Morphs:cooldown">Cooldown</td><td><strong>×90%</strong></td><td>50 Myc</td></tr>
+            <tr><td data-i18n="Morphs:damage">Damage</td><td><strong>×110%</strong></td><td>25 <span data-i18n="Resources:Mycelium.title">Mycelium</span></td></tr>
+            <tr><td data-i18n="Morphs:criticalChance">Critical Chance</td><td><strong>+1%</strong></td><td>10 <span data-i18n="Resources:Mycelium.title">Mycelium</span></td></tr>
+            <tr><td data-i18n="Morphs:criticalDamage">Critical Damage</td><td><strong>+10%</strong></td><td>10 <span data-i18n="Resources:Mycelium.title">Mycelium</span></td></tr>
+            <tr><td data-i18n="Morphs:explosionRange">Explosion Range</td><td><strong>+0,75</strong></td><td>75 <span data-i18n="Resources:Mycelium.title">Mycelium</span></td></tr>
+            <tr><td data-i18n="Morphs:cooldown">Cooldown</td><td><strong>×90%</strong></td><td>50 <span data-i18n="Resources:Mycelium.title">Mycelium</span></td></tr>
           </tbody>
         </table>
       </div>
-      <h3>Evolutions</h3>
+      <h3><span data-i18n="Wiki:skills.progression.title">Evolution Path</span></h3>
+      <h4><span data-i18n="Wiki:skills.step.targeting">Targeting (chosen when buying)</span></h4>
       <ul class="perk-list">
-        <li><img class="icon-img icon-sm" src="icons/skills/pinecone-evo-1.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Pinecone_Evo_1.title">Lame Cone</span></strong>: <span data-i18n="Evolutions:Pinecone_Evo_1.desc">Increased damage.</span></li>
-        <li><img class="icon-img icon-sm" src="icons/skills/pinecone-evo-2.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Pinecone_Evo_2.title">Critical Pinecone</span></strong>: <span data-i18n="Evolutions:Pinecone_Evo_2.desc">Critical Pinecone.</span></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/target-highest-max-hp.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="TargetingEvolutions:TargetHighestMaxHP.title">Highest max HP</span></strong>: <span data-i18n="TargetingEvolutions:TargetHighestMaxHP.desc">Aim at the enemy with highest max HP.</span></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/target-furthest-enemy.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="TargetingEvolutions:TargetFurthestEnemy.title">Furthest</span></strong> <span class="badge badge-common"><span data-i18n="Wiki:skills.default">Default</span></span>: <span data-i18n="TargetingEvolutions:TargetFurthestEnemy.desc">Aim at the furthest enemy.</span></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/target-flying-enemy.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="TargetingEvolutions:TargetFlyingEnemy.title">Flying</span></strong>: <span data-i18n="TargetingEvolutions:TargetFlyingEnemy.desc">Primarily targets flying enemies.</span></li>
+      </ul>
+      <h4><span data-i18n="Wiki:skills.step.evo1">Evolution 1</span></h4>
+      <ul class="perk-list">
+        <li><img class="icon-img icon-sm" src="icons/skills/pinecone-evo-2.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Pinecone_Evo_2.title">Critical Pinecone</span></strong>: <span data-i18n="Evolutions:Pinecone_Evo_2.desc">Critical Pinecone.</span> <em>(+5% <span data-i18n="Morphs:criticalChance">Critical Chance</span>, +75% <span data-i18n="Morphs:criticalDamage">Critical Damage</span>)</em></li>
         <li><img class="icon-img icon-sm" src="icons/skills/pinecone-evo-3.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Pinecone_Evo_3.title">Cone Rain</span></strong>: <span data-i18n="Evolutions:Pinecone_Evo_3.desc">Spawns three pinecones per tick.</span></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/pinecone-evo1-splittergranate.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Pinecone_Evo1_Splittergranate.title">Cluster Grenade</span></strong>: <span data-i18n="Evolutions:Pinecone_Evo1_Splittergranate.desc">On impact, the pinecone releases splinters that fly outward and explode where they land.</span></li>
       </ul>
-      <h3>Targeting Options</h3>
+      <h4><span data-i18n="Wiki:skills.step.evo2">Evolution 2</span></h4>
       <ul class="perk-list">
-        <li><strong><span data-i18n="TargetingEvolutions:TargetFurthestEnemy.title">Furthest</span></strong>: <span data-i18n="TargetingEvolutions:TargetFurthestEnemy.desc">Aim at the furthest enemy.</span></li>
-        <li><strong><span data-i18n="TargetingEvolutions:TargetFlyingEnemy.title">Flying</span></strong>: <span data-i18n="TargetingEvolutions:TargetFlyingEnemy.desc">Primarily targets flying enemies.</span></li>
-        <li><strong><span data-i18n="TargetingEvolutions:TargetHighestMaxHP.title">Highest max HP</span></strong>: <span data-i18n="TargetingEvolutions:TargetHighestMaxHP.desc">Aim at the enemy with highest max HP.</span></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/pinecone-evo2-catch-heal.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Pinecone_Evo2_CatchHeal.title">Cushioned Landing</span></strong>: <span data-i18n="Evolutions:Pinecone_Evo2_CatchHeal.desc">Standing near a pinecone's landing point heals you.</span></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/pinecone-evo2-more-cones.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Pinecone_Evo2_MoreCones.title">Volley</span></strong>: <span data-i18n="Evolutions:Pinecone_Evo2_MoreCones.desc">Fires additional pinecones with every throw.</span></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/pinecone-evo2-ground-pulse.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Pinecone_Evo2_GroundPulse.title">Lingering Spores</span></strong>: <span data-i18n="Evolutions:Pinecone_Evo2_GroundPulse.desc">Pinecones leave a pulsing damage zone behind after impact.</span></li>
       </ul>
-    </div>
-    <div class="skill-block">
-      <h2><img class="icon-img icon-md" src="icons/skills/plant-bombs.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <span data-i18n="Skills:plantBombs.title">Plant Bombs</span> <span class="badge"><img class="icon-img icon-sm" src="icons/skills/bonus-vs-ground.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <span data-i18n="TargetingEvolutions:BonusVsGround.title">Ground Damage</span></span></h2>
-      <p><span data-i18n="Skills:plantBombs.desc">Spawns plant bombs across a wide area that the player can activate to detonate, dealing area damage to all enemies in range.</span></p>
-      <p>Price: 100 Mycelium</p>
-      <h3>Base Stats</h3>
+      <h4><span data-i18n="Wiki:skills.step.effect">Effect Evolution (pick one)</span></h4>
+      <ul class="perk-list">
+        <li><img class="icon-img icon-sm" src="icons/skills/evolution-2-dot.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Evolution_2_DOT.title">Poison</span></strong>: <span data-i18n="Evolutions:Evolution_2_DOT.desc">Deals a portion of the damage to the enemy over time.</span> <em>(10 <span data-i18n="Evolutions:Evolution_2_DOT.effect">Ticks at 20% Damage</span>)</em></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/evolution-2-slow.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Evolution_2_Slow.title">Spore Freeze</span></strong>: <span data-i18n="Evolutions:Evolution_2_Slow.desc">Apply Slow to enemies.</span> <em>(40% <span data-i18n="Evolutions:Evolution_2_Slow.effect">Slow</span> (1s))</em></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/evolution-2-vampire.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Evolution_2_Vampire.title">Vampire</span></strong>: <span data-i18n="Evolutions:Evolution_2_Vampire.desc">Sacrifices 35% damage to convert a portion of it into healing.</span> <em>(0,55% <span data-i18n="Evolutions:Evolution_2_Vampire.effect">Lifesteal</span>)</em></li>
+      </ul>
+      <h4><span data-i18n="Wiki:skills.step.stats">Stat Evolutions (endless)</span></h4>
       <div class="table-wrap">
         <table class="data-table">
-          <thead><tr><th>Stat</th><th>Value</th></tr></thead>
+          <thead><tr><th data-i18n="Wiki:skills.col.stat">Stat</th><th data-i18n="Wiki:skills.col.perPick">Per pick</th></tr></thead>
+          <tbody>
+            <tr><td data-i18n="Morphs:damage">Damage</td><td><strong>×130%</strong></td></tr>
+            <tr><td data-i18n="Morphs:cooldown">Cooldown</td><td><strong>×85%</strong></td></tr>
+            <tr><td data-i18n="Morphs:criticalChance">Critical Chance</td><td><strong>+5%</strong></td></tr>
+            <tr><td data-i18n="Morphs:criticalDamage">Critical Damage</td><td><strong>+20%</strong></td></tr>
+            <tr><td data-i18n="Morphs:explosionRange">Explosion Range</td><td><strong>×120%</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div class="skill-block">
+      <h2><img class="icon-img icon-md" src="icons/skills/plant-bombs.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <span data-i18n="Skills:plantBombs.title">Plant Bombs</span></h2>
+      <p><span data-i18n="Skills:plantBombs.desc">Spawns plant bombs across a wide area that the player can activate to detonate, dealing area damage to all enemies in range.</span></p>
+      <p><span data-i18n="Wiki:skills.price" data-i18n-args="[&quot;100&quot;]">Price: 100 Mycelium</span></p>
+      <h3><span data-i18n="Wiki:skills.baseStats">Base Stats</span></h3>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th data-i18n="Wiki:skills.col.stat">Stat</th><th data-i18n="Wiki:skills.col.value">Value</th></tr></thead>
           <tbody>
             <tr><td data-i18n="Morphs:damage">Damage</td><td>13</td></tr>
             <tr><td data-i18n="Morphs:criticalChance">Critical Chance</td><td>0%</td></tr>
@@ -247,41 +381,68 @@
           </tbody>
         </table>
       </div>
-      <h3>Morphs</h3>
+      <h3><span data-i18n="Wiki:skills.morphs">Morphs</span></h3>
       <div class="table-wrap">
         <table class="data-table">
-          <thead><tr><th>Stat</th><th>Effect</th><th>Cost</th></tr></thead>
+          <thead><tr><th data-i18n="Wiki:skills.col.stat">Stat</th><th data-i18n="Wiki:skills.col.effect">Effect</th><th data-i18n="Wiki:skills.col.cost">Cost</th></tr></thead>
           <tbody>
-            <tr><td data-i18n="Morphs:damage">Damage</td><td><strong>×110%</strong></td><td>25 Myc</td></tr>
-            <tr><td data-i18n="Morphs:criticalChance">Critical Chance</td><td><strong>+1%</strong></td><td>10 Myc</td></tr>
-            <tr><td data-i18n="Morphs:criticalDamage">Critical Damage</td><td><strong>+10%</strong></td><td>10 Myc</td></tr>
-            <tr><td data-i18n="Morphs:explosionRange">Explosion Range</td><td><strong>+1</strong></td><td>75 Myc</td></tr>
-            <tr><td data-i18n="Morphs:entityAmount">Spawn Count</td><td><strong>+1</strong></td><td>50 Myc</td></tr>
-            <tr><td data-i18n="Morphs:lifeTime">Lifetime</td><td><strong>+5</strong></td><td>25 Myc</td></tr>
+            <tr><td data-i18n="Morphs:damage">Damage</td><td><strong>×110%</strong></td><td>25 <span data-i18n="Resources:Mycelium.title">Mycelium</span></td></tr>
+            <tr><td data-i18n="Morphs:criticalChance">Critical Chance</td><td><strong>+1%</strong></td><td>10 <span data-i18n="Resources:Mycelium.title">Mycelium</span></td></tr>
+            <tr><td data-i18n="Morphs:criticalDamage">Critical Damage</td><td><strong>+10%</strong></td><td>10 <span data-i18n="Resources:Mycelium.title">Mycelium</span></td></tr>
+            <tr><td data-i18n="Morphs:explosionRange">Explosion Range</td><td><strong>+1</strong></td><td>75 <span data-i18n="Resources:Mycelium.title">Mycelium</span></td></tr>
+            <tr><td data-i18n="Morphs:entityAmount">Spawn Count</td><td><strong>+1</strong></td><td>50 <span data-i18n="Resources:Mycelium.title">Mycelium</span></td></tr>
+            <tr><td data-i18n="Morphs:lifeTime">Lifetime</td><td><strong>+5</strong></td><td>25 <span data-i18n="Resources:Mycelium.title">Mycelium</span></td></tr>
           </tbody>
         </table>
       </div>
-      <h3>Evolutions</h3>
+      <h3><span data-i18n="Wiki:skills.progression.title">Evolution Path</span></h3>
+      <h4><span data-i18n="Wiki:skills.step.targeting">Targeting (chosen when buying)</span></h4>
+      <ul class="perk-list">
+        <li><img class="icon-img icon-sm" src="icons/skills/bonus-vs-ground.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="TargetingEvolutions:BonusVsGround.title">Ground Damage</span></strong> <span class="badge badge-common"><span data-i18n="Wiki:skills.default">Default</span></span>: <span data-i18n="TargetingEvolutions:BonusVsGround.desc">Deals more damage to ground enemies.</span></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/bonus-vs-flying.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="TargetingEvolutions:BonusVsFlying.title">Flying Damage</span></strong>: <span data-i18n="TargetingEvolutions:BonusVsFlying.desc">Deals more damage to flying enemies.</span></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/bonus-vs-elite.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="TargetingEvolutions:BonusVsElite.title">Elite Damage</span></strong>: <span data-i18n="TargetingEvolutions:BonusVsElite.desc">Deals more damage to elite and boss enemies.</span></li>
+      </ul>
+      <h4><span data-i18n="Wiki:skills.step.evo1">Evolution 1</span></h4>
       <ul class="perk-list">
         <li><img class="icon-img icon-sm" src="icons/skills/bomb-plant-evo-heal-bubble.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Bomb_Plant_Evo_HealBubble.title">Friendly Flower</span></strong>: <span data-i18n="Evolutions:Bomb_Plant_Evo_HealBubble.desc">50% chance to spawn a Heal Bubble after explosion.</span></li>
         <li><img class="icon-img icon-sm" src="icons/skills/bomb-plant-evo-speed-bubble.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Bomb_Plant_Evo_SpeedBubble.title">Speed Bubble</span></strong>: <span data-i18n="Evolutions:Bomb_Plant_Evo_SpeedBubble.desc">Gain an extra dash on trigger and a 50% chance to spawn a Speed Bubble after explosion.</span></li>
-        <li><img class="icon-img icon-sm" src="icons/skills/bomb-plant-evo-crit-flower.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Bomb_Plant_Evo_CritFlower.title">Critical Flower</span></strong>: <span data-i18n="Evolutions:Bomb_Plant_Evo_CritFlower.desc">Increase damage and crit chance.</span></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/bomb-plant-evo-crit-flower.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Bomb_Plant_Evo_CritFlower.title">Critical Flower</span></strong>: <span data-i18n="Evolutions:Bomb_Plant_Evo_CritFlower.desc">Increase damage and crit chance.</span> <em>(+5% <span data-i18n="Morphs:criticalChance">Critical Chance</span>, +75% <span data-i18n="Morphs:criticalDamage">Critical Damage</span>)</em></li>
       </ul>
-      <h3>Targeting Options</h3>
+      <h4><span data-i18n="Wiki:skills.step.evo2">Evolution 2</span></h4>
       <ul class="perk-list">
-        <li><strong><span data-i18n="TargetingEvolutions:BonusVsGround.title">Ground Damage</span></strong>: <span data-i18n="TargetingEvolutions:BonusVsGround.desc">Deals more damage to ground enemies.</span></li>
-        <li><strong><span data-i18n="TargetingEvolutions:BonusVsFlying.title">Flying Damage</span></strong>: <span data-i18n="TargetingEvolutions:BonusVsFlying.desc">Deals more damage to flying enemies.</span></li>
-        <li><strong><span data-i18n="TargetingEvolutions:BonusVsElite.title">Elite Damage</span></strong>: <span data-i18n="TargetingEvolutions:BonusVsElite.desc">Deals more damage to elite and boss enemies.</span></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/bomb-plant-evo2-double-explosion.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Bomb_Plant_Evo2_DoubleExplosion.title">Double Blast</span></strong>: <span data-i18n="Evolutions:Bomb_Plant_Evo2_DoubleExplosion.desc">The bomb detonates twice in quick succession.</span></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/bomb-plant-evo2-enemy-flower-activation.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Bomb_Plant_Evo2_EnemyFlowerActivation.title">Trip Mine</span></strong>: <span data-i18n="Evolutions:Bomb_Plant_Evo2_EnemyFlowerActivation.desc">Enemies who walk into the planted flower trigger its full explosion.</span></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/bomb-plant-evo2-lure-scent.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Bomb_Plant_Evo2_LureScent.title">Lure Scent</span></strong>: <span data-i18n="Evolutions:Bomb_Plant_Evo2_LureScent.desc">The flower releases a lure scent that has a chance to briefly draw in nearby enemies, making them gather around it before they return to their previous target.</span></li>
       </ul>
-    </div>
-    <div class="skill-block">
-      <h2><img class="icon-img icon-md" src="icons/skills/slash.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <span data-i18n="Skills:slash.title">Rotblade</span> <span class="badge"><img class="icon-img icon-sm" src="icons/skills/bonus-vs-ground.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <span data-i18n="TargetingEvolutions:BonusVsGround.title">Ground Damage</span></span></h2>
-      <p><span data-i18n="Skills:slash.desc">Swings the Rotblade close to the player. All enemies within the affected area are hit.</span></p>
-      <p>Price: 100 Mycelium</p>
-      <h3>Base Stats</h3>
+      <h4><span data-i18n="Wiki:skills.step.effect">Effect Evolution (pick one)</span></h4>
+      <ul class="perk-list">
+        <li><img class="icon-img icon-sm" src="icons/skills/evolution-2-dot.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Evolution_2_DOT.title">Poison</span></strong>: <span data-i18n="Evolutions:Evolution_2_DOT.desc">Deals a portion of the damage to the enemy over time.</span> <em>(10 <span data-i18n="Evolutions:Evolution_2_DOT.effect">Ticks at 20% Damage</span>)</em></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/evolution-2-slow.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Evolution_2_Slow.title">Spore Freeze</span></strong>: <span data-i18n="Evolutions:Evolution_2_Slow.desc">Apply Slow to enemies.</span> <em>(50% <span data-i18n="Evolutions:Evolution_2_Slow.effect">Slow</span> (1s))</em></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/evolution-2-vampire.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Evolution_2_Vampire.title">Vampire</span></strong>: <span data-i18n="Evolutions:Evolution_2_Vampire.desc">Sacrifices 35% damage to convert a portion of it into healing.</span> <em>(0,55% <span data-i18n="Evolutions:Evolution_2_Vampire.effect">Lifesteal</span>)</em></li>
+      </ul>
+      <h4><span data-i18n="Wiki:skills.step.stats">Stat Evolutions (endless)</span></h4>
       <div class="table-wrap">
         <table class="data-table">
-          <thead><tr><th>Stat</th><th>Value</th></tr></thead>
+          <thead><tr><th data-i18n="Wiki:skills.col.stat">Stat</th><th data-i18n="Wiki:skills.col.perPick">Per pick</th></tr></thead>
+          <tbody>
+            <tr><td data-i18n="Morphs:damage">Damage</td><td><strong>×130%</strong></td></tr>
+            <tr><td data-i18n="Morphs:criticalChance">Critical Chance</td><td><strong>+5%</strong></td></tr>
+            <tr><td data-i18n="Morphs:criticalDamage">Critical Damage</td><td><strong>+20%</strong></td></tr>
+            <tr><td data-i18n="Morphs:lifeTime">Lifetime</td><td><strong>×120%</strong></td></tr>
+            <tr><td data-i18n="Morphs:explosionRange">Explosion Range</td><td><strong>×120%</strong></td></tr>
+            <tr><td data-i18n="Morphs:entityAmount">Spawn Count</td><td><strong>+1</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div class="skill-block">
+      <h2><img class="icon-img icon-md" src="icons/skills/slash.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <span data-i18n="Skills:slash.title">Rotblade</span></h2>
+      <p><span data-i18n="Skills:slash.desc">Swings the Rotblade close to the player. All enemies within the affected area are hit.</span></p>
+      <p><span data-i18n="Wiki:skills.price" data-i18n-args="[&quot;100&quot;]">Price: 100 Mycelium</span></p>
+      <h3><span data-i18n="Wiki:skills.baseStats">Base Stats</span></h3>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th data-i18n="Wiki:skills.col.stat">Stat</th><th data-i18n="Wiki:skills.col.value">Value</th></tr></thead>
           <tbody>
             <tr><td data-i18n="Morphs:damage">Damage</td><td>5</td></tr>
             <tr><td data-i18n="Morphs:range">Range</td><td>5,25</td></tr>
@@ -292,41 +453,67 @@
           </tbody>
         </table>
       </div>
-      <h3>Morphs</h3>
+      <h3><span data-i18n="Wiki:skills.morphs">Morphs</span></h3>
       <div class="table-wrap">
         <table class="data-table">
-          <thead><tr><th>Stat</th><th>Effect</th><th>Cost</th></tr></thead>
+          <thead><tr><th data-i18n="Wiki:skills.col.stat">Stat</th><th data-i18n="Wiki:skills.col.effect">Effect</th><th data-i18n="Wiki:skills.col.cost">Cost</th></tr></thead>
           <tbody>
-            <tr><td data-i18n="Morphs:damage">Damage</td><td><strong>×110%</strong></td><td>25 Myc</td></tr>
-            <tr><td data-i18n="Morphs:criticalChance">Critical Chance</td><td><strong>+1%</strong></td><td>10 Myc</td></tr>
-            <tr><td data-i18n="Morphs:criticalDamage">Critical Damage</td><td><strong>+10%</strong></td><td>10 Myc</td></tr>
-            <tr><td data-i18n="Morphs:range">Range</td><td><strong>+0,75</strong></td><td>50 Myc</td></tr>
-            <tr><td data-i18n="Morphs:angle">Angle</td><td><strong>+15</strong></td><td>45 Myc</td></tr>
-            <tr><td data-i18n="Morphs:entityAmount">Spawn Count</td><td><strong>+1</strong></td><td>100 Myc</td></tr>
+            <tr><td data-i18n="Morphs:damage">Damage</td><td><strong>×110%</strong></td><td>25 <span data-i18n="Resources:Mycelium.title">Mycelium</span></td></tr>
+            <tr><td data-i18n="Morphs:criticalChance">Critical Chance</td><td><strong>+1%</strong></td><td>10 <span data-i18n="Resources:Mycelium.title">Mycelium</span></td></tr>
+            <tr><td data-i18n="Morphs:criticalDamage">Critical Damage</td><td><strong>+10%</strong></td><td>10 <span data-i18n="Resources:Mycelium.title">Mycelium</span></td></tr>
+            <tr><td data-i18n="Morphs:range">Range</td><td><strong>+0,75</strong></td><td>50 <span data-i18n="Resources:Mycelium.title">Mycelium</span></td></tr>
+            <tr><td data-i18n="Morphs:angle">Angle</td><td><strong>+15</strong></td><td>45 <span data-i18n="Resources:Mycelium.title">Mycelium</span></td></tr>
+            <tr><td data-i18n="Morphs:entityAmount">Spawn Count</td><td><strong>+1</strong></td><td>100 <span data-i18n="Resources:Mycelium.title">Mycelium</span></td></tr>
           </tbody>
         </table>
       </div>
-      <h3>Evolutions</h3>
+      <h3><span data-i18n="Wiki:skills.progression.title">Evolution Path</span></h3>
+      <h4><span data-i18n="Wiki:skills.step.targeting">Targeting (chosen when buying)</span></h4>
+      <ul class="perk-list">
+        <li><img class="icon-img icon-sm" src="icons/skills/bonus-vs-ground.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="TargetingEvolutions:BonusVsGround.title">Ground Damage</span></strong> <span class="badge badge-common"><span data-i18n="Wiki:skills.default">Default</span></span>: <span data-i18n="TargetingEvolutions:BonusVsGround.desc">Deals more damage to ground enemies.</span></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/bonus-vs-flying.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="TargetingEvolutions:BonusVsFlying.title">Flying Damage</span></strong>: <span data-i18n="TargetingEvolutions:BonusVsFlying.desc">Deals more damage to flying enemies.</span></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/bonus-vs-elite.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="TargetingEvolutions:BonusVsElite.title">Elite Damage</span></strong>: <span data-i18n="TargetingEvolutions:BonusVsElite.desc">Deals more damage to elite and boss enemies.</span></li>
+      </ul>
+      <h4><span data-i18n="Wiki:skills.step.evo1">Evolution 1</span></h4>
       <ul class="perk-list">
         <li><img class="icon-img icon-sm" src="icons/skills/slash-evo-1.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Slash_Evo_1.title">Mirror Mycelium</span></strong>: <span data-i18n="Evolutions:Slash_Evo_1.desc">A second slash appears mirrored to the original attack direction.</span></li>
-        <li><img class="icon-img icon-sm" src="icons/skills/slash-evo-2.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Slash_Evo_2.title">Great Blade</span></strong>: <span data-i18n="Evolutions:Slash_Evo_2.desc">A slow but large and powerful sword.</span></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/slash-evo-2.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Slash_Evo_2.title">Great Blade</span></strong>: <span data-i18n="Evolutions:Slash_Evo_2.desc">A slow but large and powerful sword.</span> <em>(×150% <span data-i18n="Morphs:damage">Damage</span>, ×150% <span data-i18n="Morphs:range">Range</span>, +10 <span data-i18n="Morphs:angle">Angle</span>)</em></li>
         <li><img class="icon-img icon-sm" src="icons/skills/slash-evo-3.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Slash_Evo_3.title">Rotting Cascade</span></strong>: <span data-i18n="Evolutions:Slash_Evo_3.desc">Damage increases with the number of targets hit, but is lower against a single target.</span></li>
       </ul>
-      <h3>Targeting Options</h3>
+      <h4><span data-i18n="Wiki:skills.step.evo2">Evolution 2</span></h4>
       <ul class="perk-list">
-        <li><strong><span data-i18n="TargetingEvolutions:BonusVsGround.title">Ground Damage</span></strong>: <span data-i18n="TargetingEvolutions:BonusVsGround.desc">Deals more damage to ground enemies.</span></li>
-        <li><strong><span data-i18n="TargetingEvolutions:BonusVsFlying.title">Flying Damage</span></strong>: <span data-i18n="TargetingEvolutions:BonusVsFlying.desc">Deals more damage to flying enemies.</span></li>
-        <li><strong><span data-i18n="TargetingEvolutions:BonusVsElite.title">Elite Damage</span></strong>: <span data-i18n="TargetingEvolutions:BonusVsElite.desc">Deals more damage to elite and boss enemies.</span></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/slash-evo2-execute-low-hp.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Slash_Evo2_ExecuteLowHp.title">Execute</span></strong>: <span data-i18n="Evolutions:Slash_Evo2_ExecuteLowHp.desc">Enemies below a low health threshold are instantly slain by the slash.</span></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/slash-evo2-projectile-deflect.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Slash_Evo2_ProjectileDeflect.title">Deflect</span></strong>: <span data-i18n="Evolutions:Slash_Evo2_ProjectileDeflect.desc">The slash destroys enemy projectiles caught within its arc.</span></li>
       </ul>
-    </div>
-    <div class="skill-block">
-      <h2><img class="icon-img icon-md" src="icons/skills/beam.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <span data-i18n="Skills:beam.title">Hyphal Bridge</span> <span class="badge"><img class="icon-img icon-sm" src="icons/skills/target-nearest-enemy.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <span data-i18n="TargetingEvolutions:TargetNearestEnemy.title">Nearest</span></span></h2>
-      <p><span data-i18n="Skills:beam.desc">Connects to the nearest enemy and continuously deals damage.</span></p>
-      <p>Price: 100 Mycelium</p>
-      <h3>Base Stats</h3>
+      <h4><span data-i18n="Wiki:skills.step.effect">Effect Evolution (pick one)</span></h4>
+      <ul class="perk-list">
+        <li><img class="icon-img icon-sm" src="icons/skills/evolution-2-dot.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Evolution_2_DOT.title">Poison</span></strong>: <span data-i18n="Evolutions:Evolution_2_DOT.desc">Deals a portion of the damage to the enemy over time.</span> <em>(10 <span data-i18n="Evolutions:Evolution_2_DOT.effect">Ticks at 20% Damage</span>)</em></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/evolution-2-slow.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Evolution_2_Slow.title">Spore Freeze</span></strong>: <span data-i18n="Evolutions:Evolution_2_Slow.desc">Apply Slow to enemies.</span> <em>(30% <span data-i18n="Evolutions:Evolution_2_Slow.effect">Slow</span> (1s))</em></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/evolution-2-vampire.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Evolution_2_Vampire.title">Vampire</span></strong>: <span data-i18n="Evolutions:Evolution_2_Vampire.desc">Sacrifices 35% damage to convert a portion of it into healing.</span> <em>(0,55% <span data-i18n="Evolutions:Evolution_2_Vampire.effect">Lifesteal</span>)</em></li>
+      </ul>
+      <h4><span data-i18n="Wiki:skills.step.stats">Stat Evolutions (endless)</span></h4>
       <div class="table-wrap">
         <table class="data-table">
-          <thead><tr><th>Stat</th><th>Value</th></tr></thead>
+          <thead><tr><th data-i18n="Wiki:skills.col.stat">Stat</th><th data-i18n="Wiki:skills.col.perPick">Per pick</th></tr></thead>
+          <tbody>
+            <tr><td data-i18n="Morphs:damage">Damage</td><td><strong>×130%</strong></td></tr>
+            <tr><td data-i18n="Morphs:range">Range</td><td><strong>×120%</strong></td></tr>
+            <tr><td data-i18n="Morphs:criticalChance">Critical Chance</td><td><strong>+5%</strong></td></tr>
+            <tr><td data-i18n="Morphs:criticalDamage">Critical Damage</td><td><strong>+20%</strong></td></tr>
+            <tr><td data-i18n="Morphs:entityAmount">Spawn Count</td><td><strong>+1</strong></td></tr>
+            <tr><td data-i18n="Morphs:angle">Angle</td><td><strong>×120%</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div class="skill-block">
+      <h2><img class="icon-img icon-md" src="icons/skills/beam.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <span data-i18n="Skills:beam.title">Hyphal Bridge</span></h2>
+      <p><span data-i18n="Skills:beam.desc">Connects to the nearest enemy and continuously deals damage.</span></p>
+      <p><span data-i18n="Wiki:skills.price" data-i18n-args="[&quot;100&quot;]">Price: 100 Mycelium</span></p>
+      <h3><span data-i18n="Wiki:skills.baseStats">Base Stats</span></h3>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th data-i18n="Wiki:skills.col.stat">Stat</th><th data-i18n="Wiki:skills.col.value">Value</th></tr></thead>
           <tbody>
             <tr><td data-i18n="Morphs:damage">Damage</td><td>5</td></tr>
             <tr><td data-i18n="Morphs:range">Range</td><td>10</td></tr>
@@ -336,67 +523,56 @@
           </tbody>
         </table>
       </div>
-      <h3>Morphs</h3>
+      <h3><span data-i18n="Wiki:skills.morphs">Morphs</span></h3>
       <div class="table-wrap">
         <table class="data-table">
-          <thead><tr><th>Stat</th><th>Effect</th><th>Cost</th></tr></thead>
+          <thead><tr><th data-i18n="Wiki:skills.col.stat">Stat</th><th data-i18n="Wiki:skills.col.effect">Effect</th><th data-i18n="Wiki:skills.col.cost">Cost</th></tr></thead>
           <tbody>
-            <tr><td data-i18n="Morphs:damage">Damage</td><td><strong>×110%</strong></td><td>25 Myc</td></tr>
-            <tr><td data-i18n="Morphs:criticalChance">Critical Chance</td><td><strong>+1%</strong></td><td>10 Myc</td></tr>
-            <tr><td data-i18n="Morphs:criticalDamage">Critical Damage</td><td><strong>+10%</strong></td><td>10 Myc</td></tr>
-            <tr><td data-i18n="Morphs:range">Range</td><td><strong>+0,5</strong></td><td>50 Myc</td></tr>
-            <tr><td data-i18n="Morphs:targetAmount">Target Amount</td><td><strong>+1</strong></td><td>100 Myc</td></tr>
+            <tr><td data-i18n="Morphs:damage">Damage</td><td><strong>×110%</strong></td><td>25 <span data-i18n="Resources:Mycelium.title">Mycelium</span></td></tr>
+            <tr><td data-i18n="Morphs:criticalChance">Critical Chance</td><td><strong>+1%</strong></td><td>10 <span data-i18n="Resources:Mycelium.title">Mycelium</span></td></tr>
+            <tr><td data-i18n="Morphs:criticalDamage">Critical Damage</td><td><strong>+10%</strong></td><td>10 <span data-i18n="Resources:Mycelium.title">Mycelium</span></td></tr>
+            <tr><td data-i18n="Morphs:range">Range</td><td><strong>+0,5</strong></td><td>50 <span data-i18n="Resources:Mycelium.title">Mycelium</span></td></tr>
+            <tr><td data-i18n="Morphs:targetAmount">Target Amount</td><td><strong>+1</strong></td><td>100 <span data-i18n="Resources:Mycelium.title">Mycelium</span></td></tr>
           </tbody>
         </table>
       </div>
-      <h3>Evolutions</h3>
+      <h3><span data-i18n="Wiki:skills.progression.title">Evolution Path</span></h3>
+      <h4><span data-i18n="Wiki:skills.step.targeting">Targeting (chosen when buying)</span></h4>
+      <ul class="perk-list">
+        <li><img class="icon-img icon-sm" src="icons/skills/target-nearest-enemy.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="TargetingEvolutions:TargetNearestEnemy.title">Nearest</span></strong> <span class="badge badge-common"><span data-i18n="Wiki:skills.default">Default</span></span>: <span data-i18n="TargetingEvolutions:TargetNearestEnemy.desc">Aim at the nearest enemy.</span></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/target-highest-max-hp.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="TargetingEvolutions:TargetHighestMaxHP.title">Highest max HP</span></strong>: <span data-i18n="TargetingEvolutions:TargetHighestMaxHP.desc">Aim at the enemy with highest max HP.</span></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/target-furthest-enemy.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="TargetingEvolutions:TargetFurthestEnemy.title">Furthest</span></strong>: <span data-i18n="TargetingEvolutions:TargetFurthestEnemy.desc">Aim at the furthest enemy.</span></li>
+      </ul>
+      <h4><span data-i18n="Wiki:skills.step.evo1">Evolution 1</span></h4>
       <ul class="perk-list">
         <li><img class="icon-img icon-sm" src="icons/skills/beam-evo-1.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Beam_Evo_1.title">Focus</span></strong>: <span data-i18n="Evolutions:Beam_Evo_1.desc">Increases damage the longer a connection persists.</span></li>
         <li><img class="icon-img icon-sm" src="icons/skills/beam-evo-2.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Beam_Evo_2.title">Chain Link</span></strong>: <span data-i18n="Evolutions:Beam_Evo_2.desc">Jumps from one enemy to another and deals 50% damage.</span></li>
         <li><img class="icon-img icon-sm" src="icons/skills/beam-evo-3.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Beam_Evo_3.title">In Between</span></strong>: <span data-i18n="Evolutions:Beam_Evo_3.desc">Deals 50% damage to enemies standing in the beam.</span></li>
       </ul>
-      <h3>Targeting Options</h3>
+      <h4><span data-i18n="Wiki:skills.step.evo2">Evolution 2</span></h4>
       <ul class="perk-list">
-        <li><strong><span data-i18n="TargetingEvolutions:TargetNearestEnemy.title">Nearest</span></strong>: <span data-i18n="TargetingEvolutions:TargetNearestEnemy.desc">Aim at the nearest enemy.</span></li>
-        <li><strong><span data-i18n="TargetingEvolutions:TargetFurthestEnemy.title">Furthest</span></strong>: <span data-i18n="TargetingEvolutions:TargetFurthestEnemy.desc">Aim at the furthest enemy.</span></li>
-        <li><strong><span data-i18n="TargetingEvolutions:TargetHighestMaxHP.title">Highest max HP</span></strong>: <span data-i18n="TargetingEvolutions:TargetHighestMaxHP.desc">Aim at the enemy with highest max HP.</span></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/beam-evo2-second-chain-stage.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Beam_Evo2_SecondChainStage.title">Extended Chain</span></strong>: <span data-i18n="Evolutions:Beam_Evo2_SecondChainStage.desc">The beam's chain lightning jumps to a second additional enemy.</span></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/beam-evo2-distance-damage-scaling.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Beam_Evo2_DistanceDamageScaling.title">Long Reach</span></strong>: <span data-i18n="Evolutions:Beam_Evo2_DistanceDamageScaling.desc">The beam deals increasingly more damage the farther it travels.</span></li>
       </ul>
-    </div>
-    <h2>Effect Evolutions</h2>
-    <div class="artifact-grid">
-      <div class="artifact-card">
-        <h3><img class="icon-img icon-md" src="icons/skills/evolution-2-dot.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <span data-i18n="Evolutions:Evolution_2_DOT.title">Poison</span></h3>
-        <p><span data-i18n="Evolutions:Evolution_2_DOT.desc">Deals a portion of the damage to the enemy over time.</span></p>
+      <h4><span data-i18n="Wiki:skills.step.effect">Effect Evolution (pick one)</span></h4>
+      <ul class="perk-list">
+        <li><img class="icon-img icon-sm" src="icons/skills/evolution-2-dot.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Evolution_2_DOT.title">Poison</span></strong>: <span data-i18n="Evolutions:Evolution_2_DOT.desc">Deals a portion of the damage to the enemy over time.</span> <em>(10 <span data-i18n="Evolutions:Evolution_2_DOT.effect">Ticks at 20% Damage</span>)</em></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/evolution-2-slow.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Evolution_2_Slow.title">Spore Freeze</span></strong>: <span data-i18n="Evolutions:Evolution_2_Slow.desc">Apply Slow to enemies.</span> <em>(40% <span data-i18n="Evolutions:Evolution_2_Slow.effect">Slow</span> (1s))</em></li>
+        <li><img class="icon-img icon-sm" src="icons/skills/evolution-2-vampire.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <strong><span data-i18n="Evolutions:Evolution_2_Vampire.title">Vampire</span></strong>: <span data-i18n="Evolutions:Evolution_2_Vampire.desc">Sacrifices 35% damage to convert a portion of it into healing.</span> <em>(0,55% <span data-i18n="Evolutions:Evolution_2_Vampire.effect">Lifesteal</span>)</em></li>
+      </ul>
+      <h4><span data-i18n="Wiki:skills.step.stats">Stat Evolutions (endless)</span></h4>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th data-i18n="Wiki:skills.col.stat">Stat</th><th data-i18n="Wiki:skills.col.perPick">Per pick</th></tr></thead>
+          <tbody>
+            <tr><td data-i18n="Morphs:damage">Damage</td><td><strong>×130%</strong></td></tr>
+            <tr><td data-i18n="Morphs:range">Range</td><td><strong>×120%</strong></td></tr>
+            <tr><td data-i18n="Morphs:criticalChance">Critical Chance</td><td><strong>+5%</strong></td></tr>
+            <tr><td data-i18n="Morphs:criticalDamage">Critical Damage</td><td><strong>+20%</strong></td></tr>
+            <tr><td data-i18n="Morphs:targetAmount">Target Amount</td><td><strong>+1</strong></td></tr>
+          </tbody>
+        </table>
       </div>
-      <div class="artifact-card">
-        <h3><img class="icon-img icon-md" src="icons/skills/evolution-2-slow.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <span data-i18n="Evolutions:Evolution_2_Slow.title">Spore Freeze</span></h3>
-        <p><span data-i18n="Evolutions:Evolution_2_Slow.desc">Apply Slow to enemies.</span></p>
-      </div>
-      <div class="artifact-card">
-        <h3><img class="icon-img icon-md" src="icons/skills/evolution-2-vampire.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='icons/placeholder.svg'"> <span data-i18n="Evolutions:Evolution_2_Vampire.title">Vampire</span></h3>
-        <p><span data-i18n="Evolutions:Evolution_2_Vampire.desc">Sacrifices 35% damage to convert a portion of it into healing.</span></p>
-      </div>
-    </div>
-    <h2>Stat Boost Evolutions</h2>
-    <div class="table-wrap">
-      <table class="data-table">
-        <thead><tr><th>Stat</th><th>Effect</th></tr></thead>
-        <tbody>
-          <tr><td>Angle</td><td><strong>×12000%</strong></td></tr>
-          <tr><td>Cooldown</td><td><strong>×8500%</strong></td></tr>
-          <tr><td>Critical Chance</td><td><strong>+5</strong></td></tr>
-          <tr><td>Critical Damage</td><td><strong>+20</strong></td></tr>
-          <tr><td>Damage</td><td><strong>×13000%</strong></td></tr>
-          <tr><td>Effect Radius</td><td><strong>×12000%</strong></td></tr>
-          <tr><td>Spawn Count</td><td><strong>+1</strong></td></tr>
-          <tr><td>Explosion Range</td><td><strong>×12000%</strong></td></tr>
-          <tr><td>Lifetime</td><td><strong>×12000%</strong></td></tr>
-          <tr><td>Piercing Amount</td><td><strong>+1</strong></td></tr>
-          <tr><td>Range</td><td><strong>×12000%</strong></td></tr>
-          <tr><td>Speed</td><td><strong>×12000%</strong></td></tr>
-          <tr><td>Target Amount</td><td><strong>+1</strong></td></tr>
-        </tbody>
-      </table>
     </div>
   </main>
   <site-footer class="site-footer"></site-footer>
